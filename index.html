@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szymon Sławomir Spyra | Staff Product Engineer & Full-Stack Architect</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Canvas for interactive particle system background simulation -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">&lt;SSS /&gt;</a>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Product Tech Stack</a></li>
+                <li><a href="#architecture">Architecture & Systems</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#terminal">Interactive Core CLI</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-profile-container">
+                <div class="profile-frame">
+                    <img src="profile.jpg" alt="Szymon Sławomir Spyra" class="profile-img">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> Available for Staff Product Engineering Roles
+                    </div>
+                </div>
+            </div>
+            <div class="hero-text">
+                <div class="terminal-tag">$ sys.init --role "Staff Product Engineer"</div>
+                <h1 class="hero-title">Szymon Sławomir Spyra</h1>
+                <h2 class="hero-subtitle">Staff Product Engineer & Full-Stack Architect</h2>
+                <p class="hero-description">
+                    8+ years of expertise architecting high-performance web applications, Node.js backend services, Knex.js & SQL database optimization, React frontend systems, and scalable distributed infrastructure.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#terminal" class="btn btn-secondary">Launch System Console</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">//</span> Product Engineering Philosophy</h2>
+            <div class="grid-2">
+                <div class="card about-card">
+                    <h3>Engineering Background & Mindset</h3>
+                    <p>
+                        I am a Staff-level Product Engineer with over 8 years of hands-on experience building, scaling, and maintaining production web applications. My core expertise sits firmly at the intersection of full-stack product development and backend reliability.
+                    </p>
+                    <p>
+                        I specialize in taking broad product visions and translating them into robust, performant technical implementations — bridging smooth user-facing React interfaces with high-concurrency Node.js microservices, optimized Knex.js database schemas, and Redis caching.
+                    </p>
+                </div>
+                <div class="card languages-card">
+                    <h3>Linguistic Proficiency</h3>
+                    <ul class="lang-list">
+                        <li>
+                            <div class="lang-info">
+                                <span>Polish</span>
+                                <span class="lang-level">Native Speaker (Polski)</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="lang-info">
+                                <span>English</span>
+                                <span class="lang-level">Fluent / Technical Mastery</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="lang-info">
+                                <span>Spanish</span>
+                                <span class="lang-level">Proficient (Español)</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Technology Matrix -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">//</span> Product Tech Stack (8+ Years Experience)</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Backend, Databases & SQL Stack</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express</span>
+                        <span class="tag">Knex.js (SQL Query Builder)</span>
+                        <span class="tag">MySQL / PostgreSQL</span>
+                        <span class="tag">Redis Caching</span>
+                        <span class="tag">RESTful APIs</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Frontend Engineering</h3>
+                    <div class="skill-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">JavaScript (ES6+)</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Ember.js</span>
+                        <span class="tag">Handlebars</span>
+                        <span class="tag">HTML5 / CSS3 Layouts</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Systems & Low-Level Engineering</h3>
+                    <div class="skill-tags">
+                        <span class="tag">System Architecture</span>
+                        <span class="tag">C / C++</span>
+                        <span class="tag">C#</span>
+                        <span class="tag">Kernel Modules / Performance Tuning</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Product Delivery & Open Source</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Product-Led Engineering</span>
+                        <span class="tag">Async Communication</span>
+                        <span class="tag">Open Source Ethos</span>
+                        <span class="tag">Git & CI/CD</span>
+                        <span class="tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture & Systems Section -->
+    <section id="architecture" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">//</span> Architecture & Full-Stack Systems</h2>
+            <div class="research-grid">
+                <div class="card research-card">
+                    <div class="card-header">
+                        <span class="research-icon">⚙</span>
+                        <h3>High-Performance Database & Backend Architecture</h3>
+                    </div>
+                    <p>
+                        Designing scalable relational schemas and query layers using Knex.js, MySQL, and PostgreSQL. Experienced in optimizing complex SQL queries, index strategies, and Redis caching layers to ensure low latency under heavy traffic.
+                    </p>
+                </div>
+                <div class="card research-card">
+                    <div class="card-header">
+                        <span class="research-icon">⚡</span>
+                        <h3>End-to-End Product Feature Execution</h3>
+                    </div>
+                    <p>
+                        Taking high-level product requirements and engineering them end-to-end — connecting reactive client interfaces in React/Ember.js with resilient Node.js services and robust API endpoints.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Education Section -->
+    <section id="education" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">//</span> Academic Credentials</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <span class="timeline-date">October 2023 – June 2026</span>
+                        <h3>Jagiellonian University (Uniwersytet Jagielloński)</h3>
+                        <p class="location">Kraków, Poland</p>
+                        <p class="degree">Degree Completed: B.Sc. / M.Sc. Academic Program (June 2026)</p>
+                        <p>
+                            Graduated from Poland's premier higher education institution in Kraków. Core specializations in Computer Science, Applied Mathematics, and Advanced System Architecture.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Systems Terminal -->
+    <section id="terminal" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">//</span> Live Systems Core Terminal</h2>
+            <p class="subtitle">Interact directly with the product engineering console engine below.</p>
+            
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <div class="title">szymon-spyra@product-core:~</div>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line">Product Architecture Core v8.2.0 initialized.</div>
+                    <div class="terminal-line">Type <span class="highlight">'help'</span> to view available commands.</div>
+                </div>
+                <div class="terminal-input-row">
+                    <span class="prompt">spyra-kernel$&nbsp;</span>
+                    <input type="text" id="terminal-input" placeholder="Enter command..." autocomplete="off">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+        <div class="container text-center">
+            <h2 class="section-title"><span class="accent">//</span> Direct Communication</h2>
+            <p class="contact-lead">
+                Open to Staff/Senior Product Engineering roles, architecture consultations, and open-source contributions.
+            </p>
+            <div class="email-box">
+                <span class="email-label">Official Engineering Email:</span>
+                <a href="mailto:math20250101@gmail.com" class="email-link">math20250101@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Szymon Sławomir Spyra. Architected for high performance, open source & product precision.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
