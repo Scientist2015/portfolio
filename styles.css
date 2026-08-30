@@ -41,6 +41,7 @@ body {
     pointer-events: none;
 }
 
+
 .container {
     max-width: 1140px;
     margin: 0 auto;
@@ -538,6 +539,38 @@ body {
 
 .email-link:hover {
     text-decoration: underline;
+}
+
+
+.section-divider {
+  width: 100%;
+  max-width: 800px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0) 0%, rgba(56, 189, 248, 0.4) 50%, rgba(56, 189, 248, 0) 100%);
+  margin: 60px auto 40px auto;
+}
+
+
+.video-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 60px auto;
+  width: 100%;
+  max-width: 800px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  background-color: #0b0f19;
+  display: block;
+  outline: none;
 }
 
 footer {

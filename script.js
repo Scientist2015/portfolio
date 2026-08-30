@@ -1,11 +1,3 @@
-/**
- * Szymon Sławomir Spyra - Interactive Product Engineering Portfolio
- * Built with raw vanilla JavaScript featuring:
- * 1. Interactive Canvas Particle Engine with Physics & Vector Forces
- * 2. Full-fledged Interactive Command Line Terminal with Command History & Product Tech Stack Inspection
- * 3. UI Dynamic Effects & Smooth Navigation Controllers
- */
-
 // ============================================================================
 // 1. ADVANCED CANVAS PARTICLE SYSTEM & VECTOR PHYSICS ENGINE
 // ============================================================================
@@ -220,7 +212,7 @@ class SystemTerminalEngine {
             'stack': {
                 description: 'Lists full product engineering technology stack.',
                 action: () => `<strong>Product Engineering Tech Stack:</strong><br>` +
-                              `• <em>Backend & DB:</em> Node.js, Express, Knex.js, MySQL, PostgreSQL, Redis, REST APIs<br>` +
+                              `• <em>Backend & DB:</em> Node.js, Express, Knex.js, MySQL, PostgreSQL, Redis, REST APIs, PHP<br>` +
                               `• <em>Frontend:</em> React, JavaScript (ES6+), TypeScript, Ember.js, Handlebars<br>` +
                               `• <em>Systems & Systems Tuning:</em> C, C++, C#, System Architecture<br>` +
                               `• <em>Workflows:</em> Git, CI/CD, Docker, Async Communication, Open Source`
